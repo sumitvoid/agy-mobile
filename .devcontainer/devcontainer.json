@@ -1,0 +1,12 @@
+{
+  "name": "Antigravity Mobile",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "google.geminicodeassist"
+      ]
+    }
+  },
+  "forwardPorts": [4400]
+}
